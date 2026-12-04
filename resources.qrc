@@ -1,0 +1,19 @@
+<RCC>
+  <qresource prefix="newPrefix">
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid__battery_full.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_battery_withPolarity.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_bell.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_Car.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_Car_withCharger.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_Chat.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_GasPump.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_Gear.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_Menu.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_PhoneHolder.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_powerOff.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_Search.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_Support.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_User.svg</file>
+    <file>Resources/icons/COLOR_5B91A3/Solid/solid_UserNetwork.svg</file>
+  </qresource>
+</RCC>
